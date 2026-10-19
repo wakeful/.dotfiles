@@ -1,7 +1,10 @@
 if status is-interactive
 # Commands to run in interactive sessions can go here
   starship init fish | source
-  atuin init fish | source
+  atuin init fish | string replace --all \
+      'atuin history start "$argv[1]"' \
+      'atuin history start (string replace --all -- "\\\n" " " "$argv[1]")' \
+      | source
 end
 
 set -g fish_greeting ""

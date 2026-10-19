@@ -20,7 +20,7 @@
   },
   {
     "bindings": {
-      "cmd-1": "project_panel::ToggleFocus",
+      "cmd-1": "project_panel::Toggle",
       "cmd-2": "outline_panel::ToggleFocus",
       "cmd-3": "diagnostics::Deploy",
       "cmd-4": "debug_panel::ToggleFocus",

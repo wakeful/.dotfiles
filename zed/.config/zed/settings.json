@@ -19,7 +19,9 @@
       },
     ],
     "model_parameters": [],
-    "sidebar_side": "right",
+    "threads_sidebar": {
+      "position": "right",
+    },
   },
   "agent_servers": {
     "claude-acp": {
@@ -47,7 +49,7 @@
   "confirm_quit": true,
   "current_line_highlight": "all",
   "cursor_animation": {
-    "enabled": true
+    "enabled": true,
   },
   "cursor_blink": false,
   "cursor_shape": "hollow",
