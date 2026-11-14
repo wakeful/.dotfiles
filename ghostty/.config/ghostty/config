@@ -59,7 +59,7 @@ keybind = global:cmd+shift+backspace=toggle_quick_terminal
 
 macos-dock-drop-behavior = new-window
 macos-hidden = never
-macos-icon = retro
+macos-icon = xray
 macos-non-native-fullscreen = true
 macos-shortcuts = deny
 macos-window-buttons = hidden

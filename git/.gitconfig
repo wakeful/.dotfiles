@@ -6,6 +6,7 @@
 	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAe5edyzn5eS6YTsYdBnHSSBtYrWiI8ZgmHw/JcTIPEe
 [alias]
 	ll = log --oneline --decorate --format='%C(auto)%h%d %s %C(cyan)[%an]'
+	gg = log --graph --oneline --decorate --branches --decorate-refs=refs/heads/
 [http]
 	sslVerify = true
 [core]
