@@ -119,14 +119,6 @@ if.window-title-regex-substring = "Burp Suite Professional"
 run                             = "move-node-to-workspace 4"
 
 [[on-window-detected]]
-if.app-id = "org.chromium.Chromium"
-run       = "move-node-to-workspace 4"
-
-[[on-window-detected]]
-if.app-id = "com.parallels.desktop.console"
-run       = "move-node-to-workspace 4"
-
-[[on-window-detected]]
 if.app-id = "org.kicad.kicad"
 run       = "move-node-to-workspace 5"
 
